@@ -1,0 +1,150 @@
+/* Maple & Ember Kitchen - external stylesheet shared by all pages */
+
+body {
+  background-color: #fff8ee;
+  color: #3b2a1e;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  margin-left: 10%;
+  margin-right: 10%;
+  padding-bottom: 20px;
+}
+
+h1 {
+  color: #8a4b22;
+  font-size: 40px;
+  border-bottom: 3px solid #d9822b;
+  padding-bottom: 8px;
+}
+
+h2 {
+  color: #b5703b;
+  font-size: 28px;
+}
+
+/* Navigation links (a paragraph with an id) */
+#nav {
+  background-color: #8a4b22;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 20px;
+}
+
+.navlink {
+  color: #fff8ee;
+  font-weight: bold;
+}
+
+a {
+  color: #b5703b;
+}
+
+/* Images shrink on small screens, never grow past original size */
+img {
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+.dish {
+  border: 3px solid #d9822b;
+  padding: 5px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border: 2px solid #8a4b22;
+}
+
+th {
+  background-color: #8a4b22;
+  color: #fff8ee;
+  border: 1px solid #8a4b22;
+  padding: 10px;
+}
+
+td {
+  border: 1px solid #d9b98c;
+  padding: 10px;
+}
+
+caption {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+/* Forms */
+form {
+  background-color: #f4e3c8;
+  border: 2px solid #b5703b;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+input {
+  font-size: 16px; padding: 6px; margin-bottom: 10px;
+  border: 1px solid #8a4b22; border-radius: 6px;
+}
+select {
+  font-size: 16px; padding: 6px; margin-bottom: 10px;
+  border: 1px solid #8a4b22; border-radius: 6px;
+}
+textarea {
+  font-size: 16px;
+  padding: 6px;
+  margin-bottom: 10px;
+  border: 1px solid #8a4b22;
+  border-radius: 6px;
+}
+
+button {
+  background-color: #d9822b;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border: 2px solid #8a4b22;
+  border-radius: 8px;
+  padding: 10px 20px;
+  margin-top: 10px;
+}
+
+.note {
+  font-style: italic;
+  color: #8a4b22;
+  border: 2px dashed #d9822b;
+  padding: 10px;
+}
+
+/* Mobile phones */
+@media (max-width: 600px) {
+  body {
+    margin-left: 4%;
+    margin-right: 4%;
+    font-size: 16px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  #nav {
+    font-size: 16px;
+  }
+
+  td {
+    padding: 4px;
+    font-size: 14px;
+  }
+
+  th {
+    padding: 4px;
+    font-size: 14px;
+  }
+}

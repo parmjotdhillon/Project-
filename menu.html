@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="author" content="Student Name">
+  <meta name="description" content="Menu and order calculator for Maple and Ember Kitchen">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maple and Ember Kitchen - Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Our Menu</h1>
+
+  <p id="nav">
+    <a class="navlink" href="index.html">Home</a> |
+    <a class="navlink" href="menu.html">Menu</a> |
+    <a class="navlink" href="reservation.html">Reservations</a>
+  </p>
+
+  <h2>Featured Dishes</h2>
+  <img class="dish" src="images/tomato soup.jpg" alt="Roasted tomato soup">
+  <img class="dish" src="images/wood cooked pasta.jpg" alt="Wood-fired pasta">
+  <img class="dish" src="images/cherry choc.jpg" alt="Chocolate dessert">
+
+  <h2>Food and Drink</h2>
+  <table>
+    <caption>Menu Prices</caption>
+    <tr>
+      <th>Dish</th>
+      <th>Description</th>
+      <th>Price</th>
+    </tr>
+    <tr>
+      <td>Roasted Tomato Soup</td>
+      <td>Smoky tomatoes with fresh basil</td>
+      <td>$8</td>
+    </tr>
+    <tr>
+      <td>Ember Pasta</td>
+      <td>Wood-fired pasta with garlic and herbs</td>
+      <td>$16</td>
+    </tr>
+    <tr>
+      <td>Chocolate Cake</td>
+      <td>Rich chocolate with a cherry on top</td>
+      <td>$9</td>
+    </tr>
+  </table>
+
+  <h2>Order Calculator</h2>
+  <p>Enter how many of each dish you want, then press the button.</p>
+
+  <form>
+    <label for="soupQty">Roasted Tomato Soup ($8):</label><br>
+    <input type="text" id="soupQty" placeholder="0"><br>
+
+    <label for="pastaQty">Ember Pasta ($16):</label><br>
+    <input type="text" id="pastaQty" placeholder="0"><br>
+
+    <label for="cakeQty">Chocolate Cake ($9):</label><br>
+    <input type="text" id="cakeQty" placeholder="0"><br>
+
+    <input type="button" value="Calculate Total" onclick="calculateTotal()">
+  </form>
+
+  <p id="orderResult" class="note">Your total will appear here.</p>
+
+  <hr>
+  <p>Maple and Ember Kitchen 2026 | 3452 Cedar Street, Vice City</p>
+
+  <script src="script.js"></script>
+</body>
+</html>

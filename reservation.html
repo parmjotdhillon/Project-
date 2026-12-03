@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="author" content="Student Name">
+  <meta name="description" content="Reserve a table at Maple and Ember Kitchen">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maple and Ember Kitchen - Reservations</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Reserve a Table</h1>
+
+  <p id="nav">
+    <a class="navlink" href="index.html">Home</a> |
+    <a class="navlink" href="menu.html">Menu</a> |
+    <a class="navlink" href="reservation.html">Reservations</a>
+  </p>
+
+  <p>Fill in the form below to book your table.</p>
+
+  <form>
+    <label for="username">Your Name:</label><br>
+    <input type="text" id="username" name="_username"><br>
+
+    <label for="password">Booking Password:</label><br>
+    <input type="password" id="password" name="_password"><br>
+
+    <label for="guests">Number of Guests:</label><br>
+    <input type="text" id="guests" name="guests" placeholder="e.g. 4"><br>
+
+    <label for="time">Choose a Time:</label><br>
+    <select id="time" name="time">
+      <option>Lunch (12:00 PM)</option>
+      <option>Early Dinner (5:00 PM)</option>
+      <option>Late Dinner (8:00 PM)</option>
+    </select><br>
+
+    <label>Seating Preference:</label><br>
+    <input type="radio" id="indoor" name="seating" value="indoor">
+    <label for="indoor">Indoor</label>
+    <input type="radio" id="patio" name="seating" value="patio">
+    <label for="patio">Patio</label><br><br>
+
+    <label>Special Occasion:</label><br>
+    <input type="checkbox" id="birthday" name="occasion" value="birthday">
+    <label for="birthday">Birthday</label>
+    <input type="checkbox" id="anniversary" name="occasion" value="anniversary">
+    <label for="anniversary">Anniversary</label><br><br>
+
+    <label for="message">Anything we should know?</label><br>
+    <textarea id="message" name="message" rows="4" cols="40"></textarea><br>
+
+    <input type="button" value="Check Party Size" onclick="checkPartySize()">
+    <button type="submit">Submit Reservation</button>
+  </form>
+
+  <p id="partyResult" class="note">Press "Check Party Size" to see if we can seat you.</p>
+
+  <hr>
+  <p>Maple and Ember Kitchen 2026 | 3452 Cedar Street, Vice City</p>
+
+  <script src="script.js"></script>
+</body>
+</html>
